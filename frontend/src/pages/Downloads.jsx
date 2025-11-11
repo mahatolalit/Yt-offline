@@ -33,7 +33,7 @@ export default function Downloads() {
 
     setDeletingId(id)
     try {
-      await fetch(API_ENDPOINTS.download(id), {
+      await fetch(API_ENDPOINTS.downloadDelete(id), {
         method: 'DELETE',
       })
       await fetchDownloads()
