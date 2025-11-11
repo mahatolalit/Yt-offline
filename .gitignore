@@ -1,0 +1,21 @@
+node_modules/
+dist/
+dist-electron/
+downloads/
+*.log
+.env
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+backend/config.json
+
+# Electron build artifacts
+out/
+build/
+release/
+*.exe
+*.dmg
+*.AppImage
